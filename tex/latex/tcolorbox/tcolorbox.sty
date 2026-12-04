@@ -1,4 +1,4 @@
-%% The LaTeX package tcolorbox - version 6.11.0pre1 (2026/11/11)
+%% The LaTeX package tcolorbox - version 6.11.0 (2026/12/04)
 %% tcolorbox.sty: Text color boxes
 %%
 %% -------------------------------------------------------------------------------------------
@@ -18,8 +18,8 @@
 %% This work consists of all files listed in README
 %%
 \NeedsTeXFormat{LaTeX2e}[2025-06-01]
-\ProvidesPackage{tcolorbox}[2026/11/11 version 6.11.0pre1 text color boxes]
-\def\tcb@version{6.11.0pre1}
+\ProvidesPackage{tcolorbox}[2026/12/04 version 6.11.0 text color boxes]
+\def\tcb@version{6.11.0}
 
 \RequirePackage{tikz}[2023/01/15]
 \RequirePackage{verbatim}[2003/08/22]
@@ -119,16 +119,20 @@
 \NewTaggingSocket{ tcb/box/upper } { 0 }
 \NewTaggingSocketPlug{ tcb/box/upper } { default }
   {
-    \AssignTaggingSocketPlug{ minipage/before } { tag/dflt }
-    \AssignTaggingSocketPlug{ minipage/after } { tag/dflt }
+    \AssignTaggingSocketPlug{ minipage/before } { kernel }
+    \AssignTaggingSocketPlug{ minipage/after } { kernel }
+    \AssignTaggingSocketPlug{ sec/begin }{ insidebox }
+    \AssignTaggingSocketPlug{ sec/end }{ insidebox }
   }
 \AssignTaggingSocketPlug{ tcb/box/upper } { default }
 
 \NewTaggingSocket{ tcb/box/lower } { 0 }
 \NewTaggingSocketPlug{ tcb/box/lower } { default }
   {
-    \AssignTaggingSocketPlug{ minipage/before } { tag/dflt }
-    \AssignTaggingSocketPlug{ minipage/after } { tag/dflt }
+    \AssignTaggingSocketPlug{ minipage/before } { kernel }
+    \AssignTaggingSocketPlug{ minipage/after } { kernel }
+    \AssignTaggingSocketPlug{ sec/begin }{ insidebox }
+    \AssignTaggingSocketPlug{ sec/end }{ insidebox }
   }
 \AssignTaggingSocketPlug{ tcb/box/lower } { default }
 

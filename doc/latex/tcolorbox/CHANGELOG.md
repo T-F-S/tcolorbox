@@ -22,25 +22,25 @@ and this project adheres to
 
 
 
-## [6.11.0] - 2026-xx-xx
+## [6.11.0] - 2026-12-04
 
 ### Added
 - Library `breakable`:
     XeTeX support added to `use color stack` with xdvipdfmx color-stack specials
-    provided by prong879 (pull request #374, issue #375)
+    provided by prong879 (pull request #374, issue #375)    
+- Tagging: Inside Box Marker (issue #373):
+    `\AssignTaggingSocketPlug{sec/begin}{insidebox}`
+    `\AssignTaggingSocketPlug{sec/end}{insidebox}`
 
 ### Changed
-
-### Deprecated
-
-### Removed
+- According to `latex-lab-minipage.pdf`, the default tagging plugs for `minipage/before`
+    and `minipage/after` are renamed from `tag/dlft` to `kernel`.
+    Therefore, the `\AssignTaggingSocketPlug` calls are changed for `tcolorbox`
 
 ### Fixed
 - Documentation:
     Avoid `\enquote' in the documentation (issue #369)
 - Missing CTAN package properties reported (issue #368)
-
-### Security
 
 
 

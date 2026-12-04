@@ -1,4 +1,4 @@
-# The LaTeX package tcolorbox - version 6.11.0pre1 (2026/11/11)
+# The LaTeX package tcolorbox - version 6.11.0 (2026/12/04)
 
 [![CTAN](https://img.shields.io/ctan/v/tcolorbox.svg)](https://www.ctan.org/pkg/tcolorbox)
 
